@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="Daniel Sarmiento — Agentic AI, Data Engineering, Cloud Architecture &amp; Clinical Analytics">
+  <defs>
+    <pattern id="grid-light" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent-bar-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#E24A2B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="220" rx="14" fill="#FFFFFF"/>
+  <rect width="960" height="220" rx="14" fill="url(#grid-light)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="958.5" height="218.5" rx="13.25" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="44" y="28" width="76" height="4" rx="2" fill="url(#accent-bar-light)"/>
+
+  <text x="44" y="56" fill="#0F766E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6">HEALTHCARE AGENTIC AI · ANALYTICS ENGINEERING · DATA ENGINEERING</text>
+  <text x="44" y="102" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">Daniel Sarmiento</text>
+  <text x="44" y="134" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">Agentic AI, Data Engineering, Cloud Architecture &amp; Clinical Analytics</text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">
+    <rect x="44" y="160" width="196" height="30" rx="15" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <circle cx="60" cy="175" r="3.5" fill="#0D9488"/>
+    <text x="72" y="179" fill="#1E293B">Agentic AI &amp; RAG Systems</text>
+
+    <rect x="252" y="160" width="204" height="30" rx="15" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <circle cx="268" cy="175" r="3.5" fill="#0284C7"/>
+    <text x="280" y="179" fill="#1E293B">Analytics Engineering &amp; BI</text>
+
+    <rect x="468" y="160" width="202" height="30" rx="15" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <circle cx="484" cy="175" r="3.5" fill="#E24A2B"/>
+    <text x="496" y="179" fill="#1E293B">Data &amp; Cloud Architecture</text>
+
+    <rect x="682" y="160" width="186" height="30" rx="15" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <circle cx="698" cy="175" r="3.5" fill="#7C3AED"/>
+    <text x="710" y="179" fill="#1E293B">Clinical &amp; Revenue Data</text>
+  </g>
+</svg>
